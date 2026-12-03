@@ -2,7 +2,7 @@
 **📈 Coding Streak**
 
 ```text
-🔥 Current Streak:        21 days
+🔥 Current Streak:        0 days
 🏆 Longest Streak:        59 days
 📊 Daily Average:         6 hrs 5 mins
 💪 Total Coding Time:     4,185 hrs 56 mins
@@ -22,5 +22,5 @@
 
 
 
-⏳ *Last updated on 2026-12-03 23:12:03 +07*
+⏳ *Last updated on 2026-12-04 03:01:52 +07*
 <!--END_SECTION:readme-stats-->
